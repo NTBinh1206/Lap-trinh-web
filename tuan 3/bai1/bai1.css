@@ -1,0 +1,44 @@
+#title {
+    margin: 0;
+    text-align: center;
+    color: rgb(173, 39, 39);
+    text-decoration: underline;
+    font-style:italic;
+    text-shadow: 17px 23px 9px rgba(210, 50, 50, 0.28);
+}
+h2.title2 {
+    margin: 0;
+    color: rgb(168, 37, 37);
+    text-align: left;
+    background-color: rgb(237, 237, 126)
+}
+.ver
+{
+    margin: 0;
+    color:red;
+    text-decoration: underline;
+    font-weight: Bold;
+}
+p.t2 
+{
+    margin: 0;
+    color: red;
+    text-decoration: underline;
+    font-weight:Bold;
+}
+p.para
+{
+    margin: 0;
+    color: rgb(138, 37, 123);
+    text-indent: 2em;
+}
+ul{
+    margin:0;
+}
+li {
+    margin:0;
+}
+.navbar
+{
+    background-color: rgb(223, 61, 152);
+}
