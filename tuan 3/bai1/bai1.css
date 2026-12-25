@@ -41,4 +41,13 @@ li {
 .navbar
 {
     background-color: rgb(223, 61, 152);
+    display: flex;
+    text-decoration: none;
+
 }
+.navbar a {
+    text-decoration: none;
+    border-right: 1px solid black ;
+    padding: 15px;
+    align-items: center;
+} 
